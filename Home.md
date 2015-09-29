@@ -6,8 +6,8 @@ A defect in a software is when it is said to have a bug, or doesn’t function a
 
 
 
-BIBLIOGRAPHY
 ***
+BIBLIOGRAPHY
 
 
 Basili, V., Boehm, B., Rombach, H. and Zelkowitz, M. (2005). Foundations of empirical software engineering. Berlin: Springer.
